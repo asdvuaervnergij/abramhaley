@@ -1,27 +1,30 @@
 # abramhaley.com — static site for GitHub Pages
 
-Plain HTML/CSS/JS rebuild of the Squarespace site. No build step; every image is stored in `images/`.
+Plain HTML/CSS/JS redesign of the old Squarespace site (same copy and photos, new layout). No build step; every image is stored in `images/`.
 
 ```
 index.html            Home
-mentor/index.html     Mentor (old URL /mentor still works — Pages redirects to /mentor/)
-contact/index.html    Contact (mentoring + speaking forms)
+mentor/index.html     "My Story" (old URL /mentor still works — Pages redirects to /mentor/)
+contact/index.html    Contact (one form: mentoring / speaking / pastor coaching)
 404.html              Not-found page
-css/style.css         All styling
+css/site.css          All styling
 js/site.js            Mobile menu + contact forms
 images/               Photos, favicon, og-image.jpg (link-preview image)
 CNAME                 www.abramhaley.com
 .nojekyll             Tells GitHub to serve files as-is
 ```
 
-## Contact forms — read this
-Squarespace's form inbox doesn't come along. Both forms ("Contact Abram for Mentoring" and "Contact Abram To Speak") now open the visitor's email app with every answer filled in, addressed to the email in the first lines of `js/site.js`:
+## Contact form — read this
+Squarespace's form inbox doesn't come along. The new form sends through **Web3Forms** (free, no account login needed for visitors):
 
-```js
-var CONTACT_EMAIL = "REPLACE_WITH_ABRAM_EMAIL";
-```
+1. Go to web3forms.com, enter Abram's email, and it emails him an access key.
+2. Paste the key into the top of the form section in `js/site.js`:
+   ```js
+   var WEB3FORMS_KEY = "";
+   ```
+3. Until a key is set, the form runs in preview mode: it shows "Thank you" but sends nothing.
 
-Set that before going live. (If you want submissions without the visitor's email app, a free Formspree/Web3Forms account can be swapped in later.)
+Home-page cards link to `/contact/?topic=Speaking` etc., which pre-selects the topic.
 
 ## Publish
 1. On the new GitHub account, create a public repo (e.g. `abramhaley.com`) and push this folder's contents to `main`.
@@ -48,4 +51,4 @@ Remove the Squarespace A records (198.49.23.144/145, 198.185.159.144/145) and th
 Cancel the **website plan only**. The domain abramhaley.com is registered at Squarespace, so keep the domain subscription (it renews 2027-12-28) or transfer it out first.
 
 ## Editing
-Text lives directly in each page's HTML. After any CSS change, bump `style.css?v=N` in all four HTML files so browsers fetch the new version.
+Text lives directly in each page's HTML. After any CSS change, bump `site.css?v=N` / `site.js?v=N` in all four HTML files so browsers fetch the new version.

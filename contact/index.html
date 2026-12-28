@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact — Abram Haley</title>
-<meta name="description" content="Contact Abram Haley for mentoring or to speak at your event.">
+<meta name="description" content="Reach out to Abram Haley for mentoring, speaking, or coaching for pastors.">
+
 <meta property="og:title" content="Contact — Abram Haley">
-<meta property="og:description" content="Contact Abram Haley for mentoring or to speak at your event.">
+<meta property="og:description" content="Reach out to Abram Haley for mentoring, speaking, or coaching for pastors.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.abramhaley.com/contact/">
 <meta property="og:image" content="https://www.abramhaley.com/images/og-image.jpg">
@@ -16,106 +17,145 @@
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css?v=3">
 </head>
-<body class="contact">
-<header class="site-header">
-  <p class="site-title"><a href="../">Abram Haley</a></p>
-  <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
-  <nav class="site-nav" aria-label="Primary"><ul><li><a href="../">Home</a></li><li><a href="../mentor/">Mentor</a></li><li><a href="../contact/" aria-current="page" class="btn-outline">Contact</a></li></ul></nav>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="../">Abram Haley</a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <nav aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../mentor/">My Story</a>
+      <a href="../contact/" class="cta" aria-current="page">Contact</a>
+    </nav>
+  </div>
 </header>
 
-<section class="banner">
-  <div>
-    <p class="kicker">Contact</p>
-    <p class="big">Abram Haley</p>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h1>Let&rsquo;s talk.</h1>
+      <p class="intro">Whether you&rsquo;re looking for a mentor, planning an event, or you&rsquo;re a pastor who needs someone in your corner, I&rsquo;d love to hear from you.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#message">Send a message</a>
+        <a class="btn btn-ghost" href="#ways">How I can help</a>
+      </div>
+    </div>
+    <div class="hero-photo"><img src="../images/abram-2.jpg" alt="Abram Haley" width="666" height="1000"></div>
   </div>
 </section>
 
-<main>
-<div class="wrap">
-<div class="gallery">
-  <img src="../images/abram-1.jpg" alt="Abram Haley" width="1000" height="1501">
-  <img src="../images/abram-2.jpg" alt="Abram Haley" width="1000" height="1501">
-  <img src="../images/abram-3.jpg" alt="Abram Haley" width="1000" height="1501">
-</div>
-<div class="contact-block center">
-  <p class="lede">Are you in need of a mentor?</p>
-  <h2 class="display">Contact Abram for Mentoring</h2>
-  <button class="btn small" data-open="mentor-form">Open Form</button>
-</div>
-<div class="contact-block center">
-  <p class="lede">Thanks for considering me to play a role at your next event&mdash;I am always honored to be invited to an event that is important to you and your team!</p>
-  <h2 class="display">Contact Abram To Speak</h2>
-  <button class="btn small" data-open="speak-form">Open Form</button>
-</div>
-<div class="contact-block center">
-  <p class="lede">Are you a pastor carrying the weight of ministry? I coach pastors through The Authentic Pastor.</p>
-  <h2 class="display">Coaching for Pastors</h2>
-  <a class="btn small" href="https://www.theauthenticpastor.com/about#team" target="_blank" rel="noopener">The Authentic Pastor</a>
-</div>
-<hr class="rule">
-<dialog class="form-dialog" id="mentor-form"><form method="dialog" class="form-inner" data-subject="Mentoring request">
-<button class="close-x" value="cancel" formnovalidate aria-label="Close">&times;</button>
-<h3>Contact Abram for Mentoring</h3>
-<div class="field"><span class="label">Name</span><div class="row">
-<div><label for="m-first">First Name <span class="req">(required)</span></label><input id="m-first" name="First Name" required></div>
-<div><label for="m-last">Last Name <span class="req">(required)</span></label><input id="m-last" name="Last Name" required></div></div></div>
-<div class="field"><label for="m-subject">Subject<span class="req">(required)</span></label><input id="m-subject" name="Subject" type="text" required></div>
-<div class="field"><label for="m-phone">Mobile Phone<span class="req">(required)</span></label><input id="m-phone" name="Mobile Phone" type="tel" required></div>
-<div class="field"><label for="m-email">Email Address<span class="req">(required)</span></label><input id="m-email" name="Email Address" type="email" required></div>
-<div class="field"><label for="m-msg">Message<span class="req">(required)</span></label><textarea id="m-msg" name="Message" required></textarea></div>
-<p class="hint">Suggest up to three times to meet:</p>
-<div class="field"><span class="label">Option 1<span class="req">(required)</span></span><div class="row">
-<div><label for="m-date1">Date</label><input id="m-date1" name="Date - Option 1" type="date" required></div>
-<div><label for="m-time1">Time (Central Time)</label><input id="m-time1" name="Time - Option 1 (Central)" type="time" required></div></div></div><div class="field"><span class="label">Option 2</span><div class="row">
-<div><label for="m-date2">Date</label><input id="m-date2" name="Date - Option 2" type="date"></div>
-<div><label for="m-time2">Time (Central Time)</label><input id="m-time2" name="Time - Option 2 (Central)" type="time"></div></div></div><div class="field"><span class="label">Option 3</span><div class="row">
-<div><label for="m-date3">Date</label><input id="m-date3" name="Date - Option 3" type="date"></div>
-<div><label for="m-time3">Time (Central Time)</label><input id="m-time3" name="Time - Option 3 (Central)" type="time"></div></div></div>
-<div class="form-submit"><button class="btn small" type="submit">Submit</button></div>
-<p class="form-note">Submitting opens your email app with this message filled in. Just press send.</p>
-</form></dialog>
-<dialog class="form-dialog" id="speak-form"><form method="dialog" class="form-inner" data-subject="Speaking request">
-<button class="close-x" value="cancel" formnovalidate aria-label="Close">&times;</button>
-<h3>Contact Abe</h3>
-<div class="field"><span class="label">Contact Person Name:</span><p class="hint">Let's be friends!</p><div class="row">
-<div><label for="s-first">First Name <span class="req">(required)</span></label><input id="s-first" name="First Name" required></div>
-<div><label for="s-last">Last Name <span class="req">(required)</span></label><input id="s-last" name="Last Name" required></div></div></div>
-<div class="field"><label for="s-phone">Contact Person Mobile Phone:<span class="req">(required)</span></label><p class="hint">Let's be real, we might not be able to catch each other on the office phone.</p><input id="s-phone" name="Contact Person Mobile Phone:" type="tel" required></div>
-<div class="field"><label for="s-email">Contact Person Email Address:<span class="req">(required)</span></label><p class="hint">Emailing is a great way for us to communicate.</p><input id="s-email" name="Contact Person Email Address:" type="email" required></div>
-<div class="field"><label for="s-title">Contact Person Title:<span class="req">(required)</span></label><p class="hint">(For Example: Abe Haley, Backup Dancer)</p><input id="s-title" name="Contact Person Title:" type="text" required></div>
-<div class="field"><label for="s-org">Name of Organization:<span class="req">(required)</span></label><input id="s-org" name="Name of Organization:" type="text" required></div>
-<div class="field"><label for="s-web">Organization Website:</label><p class="hint">If you do not have one, we can still be friends.</p><input id="s-web" name="Organization Website:" type="text"></div>
-<div class="field"><span class="label">Organization Address:<span class="req">(required)</span></span>
-<div class="field"><label for="s-country">Country</label><input id="s-country" name="Country" value="United States"></div>
-<div class="field"><label for="s-addr1">Address Line 1 <span class="req">(required)</span></label><input id="s-addr1" name="Address Line 1" required></div>
-<div class="field"><label for="s-addr2">Address Line 2</label><input id="s-addr2" name="Address Line 2"></div>
-<div class="row three"><div><label for="s-city">City <span class="req">(required)</span></label><input id="s-city" name="City" required></div>
-<div><label for="s-state">State <span class="req">(required)</span></label><input id="s-state" name="State" required></div>
-<div><label for="s-zip">ZIP Code <span class="req">(required)</span></label><input id="s-zip" name="ZIP Code" required></div></div></div>
-<div class="field"><label for="s-purpose">What is the Purpose of this Event?<span class="req">(required)</span></label><textarea id="s-purpose" name="What is the Purpose of this Event?" required></textarea></div>
-<div class="field"><label for="s-date">Date of Event:<span class="req">(required)</span></label><input id="s-date" name="Date of Event:" type="date" required></div>
-<div class="field"><label for="s-where">Where is this event being held? (City, State):</label><input id="s-where" name="Where is this event being held? (City, State):" type="text"></div>
-<div class="field"><label for="s-aud">Who is your primary audience? (i.e. parents, employees, leaders, teenagers, etc…)<span class="req">(required)</span></label><input id="s-aud" name="Who is your primary audience? (i.e. parents, employees, leaders, teenagers, etc…)" type="text" required></div>
-<div class="field"><label for="s-len">What is the approximate length of each speaking session?<span class="req">(required)</span></label><input id="s-len" name="What is the approximate length of each speaking session?" type="text" required></div>
-<div class="field"><label for="s-theme">What is your topic/theme of your event?</label><input id="s-theme" name="What is your topic/theme of your event?" type="text"></div>
-<div class="field"><label for="s-topic">What would you like Abe to speak on?</label><input id="s-topic" name="What would you like Abe to speak on?" type="text"></div>
-<div class="field"><label for="s-times">How many times would you like Abe to speak?<span class="req">(required)</span></label><input id="s-times" name="How many times would you like Abe to speak?" type="text" required></div>
-<div class="field"><label for="s-heard">How did you hear about Abe?</label><input id="s-heard" name="How did you hear about Abe?" type="text"></div>
-<div class="field"><label for="s-q">Questions or comments:<span class="req">(required)</span></label><textarea id="s-q" name="Questions or comments:" required></textarea></div>
-<div class="form-submit"><button class="btn small" type="submit">Submit</button></div>
-<p class="form-note">Submitting opens your email app with this message filled in. Just press send.</p>
-</form></dialog>
-</div>
-</main>
+<section class="ways" id="ways">
+  <div class="wrap">
+    <h2>Three ways to work together</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="num">01</div>
+        <h3>Mentoring</h3>
+        <p>One-on-one conversations about faith, leadership, and what&rsquo;s next for you. I&rsquo;ll share what I&rsquo;ve learned, the wins and the failures, and walk with you as you grow.</p>
+        <p class="for"><strong>A good fit for</strong>Young leaders, students, and anyone ready to grow.</p>
+        <div class="links"><a class="btn btn-ghost" href="#message" data-topic="Mentoring">Ask about mentoring</a></div>
+      </article>
+      <article class="card">
+        <div class="num">02</div>
+        <h3>Speaking</h3>
+        <p>I&rsquo;m always honored to be invited to an event that matters to you and your team. I&rsquo;ve been speaking to students, families, and leaders since 2001.</p>
+        <p class="for"><strong>A good fit for</strong>Camps, conferences, churches, and staff or leadership events.</p>
+        <div class="links"><a class="btn btn-ghost" href="#message" data-topic="Speaking">Invite Abram to speak</a></div>
+      </article>
+      <article class="card">
+        <div class="num">03</div>
+        <h3>Coaching for pastors</h3>
+        <p>Ministry asks a lot, and pastors are rarely asked how they&rsquo;re really doing. As a pastoral coach with The Authentic Pastor, I help pastors live whole and lead well.</p>
+        <p class="for"><strong>A good fit for</strong>Pastors and church leaders who are tired of pretending.</p>
+        <div class="links">
+          <a class="btn btn-ghost" href="https://www.theauthenticpastor.com/about#team" target="_blank" rel="noopener">Visit The Authentic Pastor &#8599;</a>
+          <a class="textlink" href="#message" data-topic="Pastor coaching">or message me directly</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
-<div class="social">
-  <a href="https://www.facebook.com/10152217539714355" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a>
-  <a href="https://www.instagram.com/pastor_abram/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21 8.3c-.1-1.5-.4-2.8-1.5-3.8S17.2 3.1 15.7 3c-1.5-.1-6-.1-7.5 0-1.5.1-2.8.4-3.8 1.5S3.1 6.8 3 8.3c-.1 1.5-.1 6 0 7.5.1 1.5.4 2.8 1.5 3.8s2.3 1.4 3.8 1.5c1.5.1 6 .1 7.5 0 1.5-.1 2.8-.4 3.8-1.5s1.4-2.3 1.5-3.8c.1-1.5.1-6 0-7.5zM19.1 17.5a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.4.4s-4.2.1-5.4-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.4s-.1-4.2.4-5.4a3 3 0 0 1 1.7-1.7c1.2-.5 4-.4 5.4-.4s4.2-.1 5.4.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.4s.1 4.2-.4 5.4z"/></svg></a>
-</div>
-<footer class="site-footer">&copy; Abram Haley</footer>
-<script src="../js/site.js?v=2"></script>
+<section class="quote">
+  <div class="wrap">
+    <img src="../images/jason-laird.jpg" alt="Jason Laird" width="278" height="278" loading="lazy">
+    <div>
+      <blockquote>I consider Abram an amazing leader, pastor, communicator and friend, and I truly believe that the best is yet to come for his life, leadership and ministry.</blockquote>
+      <cite><b>Jason Laird</b> &middot; Sidecar leader, San Francisco, CA</cite>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="message">
+  <div class="wrap">
+    <div class="side">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Send a message</h2>
+      <p>Tell me a little about what you&rsquo;re looking for. I read every message myself and will reply by email.</p>
+      <p class="alt">Prefer social? Find me on <a href="https://www.instagram.com/pastor_abram/" target="_blank" rel="noopener">Instagram</a> or <a href="https://www.facebook.com/10152217539714355" target="_blank" rel="noopener">Facebook</a>.</p>
+    </div>
+
+    <div>
+      <form id="contact-form" novalidate>
+        <fieldset>
+          <legend>What&rsquo;s this about?</legend>
+          <div class="topics">
+            <input type="radio" name="topic" id="t1" value="Mentoring" checked><label for="t1">Mentoring</label>
+            <input type="radio" name="topic" id="t2" value="Speaking"><label for="t2">Speaking</label>
+            <input type="radio" name="topic" id="t3" value="Pastor coaching"><label for="t3">Pastor coaching</label>
+            <input type="radio" name="topic" id="t4" value="Something else"><label for="t4">Something else</label>
+          </div>
+        </fieldset>
+
+        <p class="pastor-note" id="pastor-note">You can also start with The Authentic Pastor&rsquo;s <a href="https://www.theauthenticpastor.com/about" target="_blank" rel="noopener">free ministry health assessment</a>.</p>
+
+        <div class="grid2">
+          <div class="f"><label for="name">Your name</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+          <div class="f"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+        </div>
+        <div class="f"><label for="phone">Phone <span class="opt">(optional)</span></label><input type="tel" id="phone" name="phone" autocomplete="tel"></div>
+
+        <div class="speaking-extra" id="speaking-extra">
+          <p class="label">A few event details help me check my calendar:</p>
+          <div class="grid2">
+            <div class="f"><label for="org">Organization</label><input type="text" id="org" name="organization"></div>
+            <div class="f"><label for="edate">Event date</label><input type="date" id="edate" name="event_date"></div>
+          </div>
+          <div class="grid2">
+            <div class="f"><label for="eloc">Location <span class="opt">(city, state)</span></label><input type="text" id="eloc" name="event_location"></div>
+            <div class="f"><label for="aud">Audience</label><input type="text" id="aud" name="audience" placeholder="Students, leaders, parents…"></div>
+          </div>
+        </div>
+
+        <div class="f"><label for="msg">Message</label><textarea id="msg" name="message" required placeholder="What would you like to talk about?"></textarea></div>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+        <button class="btn btn-primary" type="submit">Send message</button>
+        <p class="status" id="status" role="status"></p>
+      </form>
+      <div class="thanks" id="thanks" role="status">
+        <h3>Thank you!</h3>
+        <p>Your message is on its way. I&rsquo;ll get back to you by email soon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="wrap">
+    <span>&copy; Abram Haley</span>
+    <div class="social">
+      <a href="https://www.facebook.com/10152217539714355" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a>
+      <a href="https://www.instagram.com/pastor_abram/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21 8.3c-.1-1.5-.4-2.8-1.5-3.8S17.2 3.1 15.7 3c-1.5-.1-6-.1-7.5 0-1.5.1-2.8.4-3.8 1.5S3.1 6.8 3 8.3c-.1 1.5-.1 6 0 7.5.1 1.5.4 2.8 1.5 3.8s2.3 1.4 3.8 1.5c1.5.1 6 .1 7.5 0 1.5-.1 2.8-.4 3.8-1.5s1.4-2.3 1.5-3.8c.1-1.5.1-6 0-7.5zM19.1 17.5a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.4.4s-4.2.1-5.4-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.4s-.1-4.2.4-5.4a3 3 0 0 1 1.7-1.7c1.2-.5 4-.4 5.4-.4s4.2-.1 5.4.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.4s.1 4.2-.4 5.4z"/></svg></a>
+    </div>
+  </div>
+</footer>
+<script src="../js/site.js?v=3"></script>
 </body>
 </html>
