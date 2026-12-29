@@ -13,6 +13,8 @@
 // Form delivery: Web3Forms (free). Create a key at web3forms.com with Abram's email,
 // paste it here. While empty, the form runs in preview mode and sends nothing.
 var WEB3FORMS_KEY = "";
+// Fallback while there is no key: the form opens the visitor's email app addressed here.
+var CONTACT_EMAIL = "fisher4jc@gmail.com";
 
 (function () {
   var form = document.getElementById('contact-form');
@@ -54,8 +56,16 @@ var WEB3FORMS_KEY = "";
     function done() { form.style.display = 'none'; document.getElementById('thanks').style.display = 'block'; }
 
     if (!WEB3FORMS_KEY) {
+      var skip = { botcheck: 1, subject: 1, from_name: 1, topic: 1 };
+      var lines = ['Topic: ' + topic()];
+      Object.keys(data).forEach(function (k) {
+        if (!skip[k] && data[k]) lines.push(k.replace(/_/g, ' ').replace(/^./, function (c) { return c.toUpperCase(); }) + ': ' + data[k]);
+      });
+      var url = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent(data.subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+      (window.openMail || function (u) { window.location.href = u; })(url);
       done();
-      document.querySelector('#thanks p').textContent = 'Preview mode: nothing was sent. Once the form key is added, messages go straight to Abram\u2019s inbox.';
+      document.querySelector('#thanks h3').textContent = 'Almost there!';
+      document.querySelector('#thanks p').innerHTML = 'Your email app should open with your message ready. Just hit send. If nothing opened, email Abram at <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + '</a>.';
       return;
     }
     status.textContent = 'Sending…';
