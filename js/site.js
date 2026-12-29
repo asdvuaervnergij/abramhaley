@@ -10,11 +10,11 @@
   });
 })();
 
-// Form delivery: Web3Forms (free). Messages go to the inbox the key was created with (fisher4jc@gmail.com).
+// Form delivery: Web3Forms (free). Messages go to the inbox set in the Web3Forms account.
 // Public by design: this key only lets visitors send messages to that inbox.
 var WEB3FORMS_KEY = "98724689-d781-4128-924d-2a0fdd2fba8c";
 // Fallback if the key is ever removed: the form opens the visitor's email app addressed here.
-var CONTACT_EMAIL = "fisher4jc@gmail.com";
+var CONTACT_EMAIL = "abram@abramhaley.com";
 
 (function () {
   var form = document.getElementById('contact-form');
