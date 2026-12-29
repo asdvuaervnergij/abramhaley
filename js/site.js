@@ -10,10 +10,10 @@
   });
 })();
 
-// Form delivery: Web3Forms (free). Create a key at web3forms.com with Abram's email,
-// paste it here. While empty, the form runs in preview mode and sends nothing.
-var WEB3FORMS_KEY = "";
-// Fallback while there is no key: the form opens the visitor's email app addressed here.
+// Form delivery: Web3Forms (free). Messages go to the inbox the key was created with (fisher4jc@gmail.com).
+// Public by design: this key only lets visitors send messages to that inbox.
+var WEB3FORMS_KEY = "98724689-d781-4128-924d-2a0fdd2fba8c";
+// Fallback if the key is ever removed: the form opens the visitor's email app addressed here.
 var CONTACT_EMAIL = "fisher4jc@gmail.com";
 
 (function () {
@@ -76,7 +76,7 @@ var CONTACT_EMAIL = "fisher4jc@gmail.com";
     }).then(function (r) { return r.json(); }).then(function (j) {
       if (j.success) done(); else throw 0;
     }).catch(function () {
-      status.textContent = 'Something went wrong. Please try again, or message Abram on Instagram.';
+      status.textContent = 'Something went wrong. Please try again, or email Abram at ' + CONTACT_EMAIL + '.';
     });
   });
 })();
