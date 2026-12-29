@@ -69,14 +69,14 @@ var CONTACT_EMAIL = "fisher4jc@gmail.com";
       return;
     }
     status.textContent = 'Sending…';
-    data.access_key = WEB3FORMS_KEY;
-    fetch('https://api.web3forms.com/submit', {
-      method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify(data)
-    }).then(function (r) { return r.json(); }).then(function (j) {
-      if (j.success) done(); else throw 0;
-    }).catch(function () {
-      status.textContent = 'Something went wrong. Please try again, or email Abram at ' + CONTACT_EMAIL + '.';
-    });
+    var fd = new FormData();
+    fd.append('access_key', WEB3FORMS_KEY);
+    Object.keys(data).forEach(function (k) { if (k !== 'botcheck') fd.append(k, data[k]); });
+    fetch('https://api.web3forms.com/submit', { method: 'POST', body: fd })
+      .then(function (r) { return r.json(); }).then(function (j) {
+        if (j.success) { status.textContent = ''; done(); } else throw 0;
+      }).catch(function () {
+        status.innerHTML = 'Something went wrong. Please try again, or email Abram at <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + '</a>.';
+      });
   });
 })();
